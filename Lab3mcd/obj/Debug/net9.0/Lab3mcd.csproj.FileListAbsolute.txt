@@ -1,0 +1,14 @@
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\bin\Debug\net9.0\Lab3mcd.exe
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\bin\Debug\net9.0\Lab3mcd.deps.json
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\bin\Debug\net9.0\Lab3mcd.runtimeconfig.json
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\bin\Debug\net9.0\Lab3mcd.dll
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\bin\Debug\net9.0\Lab3mcd.pdb
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.AssemblyInfoInputs.cache
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.AssemblyInfo.cs
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.dll
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\refint\Lab3mcd.dll
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.pdb
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\Lab3mcd.genruntimeconfig.cache
+C:\Users\lenovo\Desktop\RRR\Lab3mcd\Lab3mcd\obj\Debug\net9.0\ref\Lab3mcd.dll
